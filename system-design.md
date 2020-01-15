@@ -35,7 +35,7 @@
  }
 
  PlaylistService {
-   create({title})
+   create({title, list})
    modifyById(_id,{title,list})
    getPlaylistById(_id)
    searchPlaylist(filter)
