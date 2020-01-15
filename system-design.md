@@ -31,6 +31,7 @@
    }
    add({key,bucket}) 
    modify({title})
+   searchMusic(filter)
  }
 
  PlaylistService {
