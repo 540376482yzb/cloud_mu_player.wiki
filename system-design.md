@@ -9,6 +9,13 @@
    }
  }
 
+ Music_PLaylist_Item {
+  _id: int,
+  musicItemId:int,
+  playlistId:int
+ 
+ }
+
  PlaylistEntry {
   _id:int,
   title:str,
@@ -18,7 +25,8 @@
  Playlist {
   _id:int,
   title:str,
-  list:[PlaylistEntry] 
+  list:[PlaylistEntry],
+  status:'draft' | 'published'
  }
 ```
 
@@ -41,3 +49,7 @@
    searchPlaylist(filter)
  }
 ```
+
+## Tech choice for back-end service
+* GCP could function for web services and file storage
+* Postgres for the database
