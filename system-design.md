@@ -53,3 +53,8 @@
 ## Tech choice for back-end service
 * GCP could function for web services and file storage
 * Postgres for the database
+
+## Platform
+* mobible app
+* web client
+* GCP serverless back-end
